@@ -1,49 +1,49 @@
 window.TACTICAL_FEED_DATA = {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-21T21:07:02.808997Z",
-  "lastAttemptAt": "2026-12-21T21:06:43.902131Z",
+  "updatedAt": "2026-12-22T02:42:17.554061Z",
+  "lastAttemptAt": "2026-12-22T02:41:58.857120Z",
   "lastSuccessfulScanAt": "2026-12-21T21:07:02.808997Z",
-  "scanStatus": "ok",
+  "scanStatus": "partial",
   "sourceHealth": [
     {
       "source": "news:UEFA Champions League",
       "ok": true,
-      "checkedAt": "2026-12-21T21:06:43.902454Z",
+      "checkedAt": "2026-12-22T02:41:58.857564Z",
       "count": 0
     },
     {
       "source": "news:Premier League",
       "ok": true,
-      "checkedAt": "2026-12-21T21:06:43.902454Z",
+      "checkedAt": "2026-12-22T02:41:58.857564Z",
       "count": 0
     },
     {
       "source": "news:MLS",
       "ok": true,
-      "checkedAt": "2026-12-21T21:06:43.902454Z",
+      "checkedAt": "2026-12-22T02:41:58.857564Z",
       "count": 0
     },
     {
       "source": "news:Bundesliga",
       "ok": true,
-      "checkedAt": "2026-12-21T21:06:43.902454Z",
+      "checkedAt": "2026-12-22T02:41:58.857564Z",
       "count": 0
     },
     {
       "source": "news:Serie A",
       "ok": true,
-      "checkedAt": "2026-12-21T21:06:43.902454Z",
+      "checkedAt": "2026-12-22T02:41:58.857564Z",
       "count": 0
     },
     {
       "source": "bundesliga:production",
       "ok": true,
-      "checkedAt": "2026-12-21T21:06:43.902454Z"
+      "checkedAt": "2026-12-22T02:41:58.857564Z"
     },
     {
       "source": "amazon:prime-vision",
       "ok": true,
-      "checkedAt": "2026-12-21T21:06:46.210482Z",
+      "checkedAt": "2026-12-22T02:42:01.230037Z",
       "count": 0,
       "pagesChecked": 2,
       "evidenceMode": "official-help-reviewed/client-rendered",
@@ -53,7 +53,7 @@ window.TACTICAL_FEED_DATA = {
     {
       "source": "sky:bundesliga-tactical",
       "ok": true,
-      "checkedAt": "2026-12-21T21:06:49.376839Z",
+      "checkedAt": "2026-12-22T02:42:04.846284Z",
       "count": 0,
       "exportsChecked": 11,
       "exportsExpected": 11,
@@ -62,38 +62,40 @@ window.TACTICAL_FEED_DATA = {
     {
       "source": "cbs:golazo-tactical",
       "ok": true,
-      "checkedAt": "2026-12-21T21:07:00.930472Z",
+      "checkedAt": "2026-12-22T02:42:15.151677Z",
       "count": 0,
       "duplicatesSuppressed": 0
     },
     {
       "source": "mls:alternate-cameras",
       "ok": true,
-      "checkedAt": "2026-12-21T21:07:00.930472Z",
+      "checkedAt": "2026-12-22T02:42:15.151677Z",
       "count": 0,
       "duplicatesSuppressed": 0
     },
     {
       "source": "premierleague:alternate-cameras",
-      "ok": true,
-      "checkedAt": "2026-12-21T21:07:00.930472Z",
-      "count": 0,
-      "duplicatesSuppressed": 0
+      "ok": false,
+      "checkedAt": "2026-12-22T02:42:15.151677Z",
+      "error": "HTTPError"
     },
     {
       "source": "ligue1:expert-mode",
       "ok": true,
-      "checkedAt": "2026-12-21T21:07:00.930472Z",
+      "checkedAt": "2026-12-22T02:42:15.151677Z",
       "count": 0,
       "duplicatesSuppressed": 0
     },
     {
       "source": "global:camera-feed-discovery",
-      "ok": true,
-      "checkedAt": "2026-12-21T21:07:01.732674Z",
+      "ok": false,
+      "checkedAt": "2026-12-22T02:42:16.072380Z",
       "count": 7,
-      "queriesChecked": 3,
-      "queriesExpected": 3
+      "queriesChecked": 2,
+      "queriesExpected": 3,
+      "errors": [
+        "HTTPError"
+      ]
     }
   ],
   "feeds": [
@@ -113,7 +115,7 @@ window.TACTICAL_FEED_DATA = {
       "notes": "Worldwide discovery lead. Exact fixture, public territory and viewing route must be verified before confirmation. Any language or video-only feed is eligible.",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSENIRzc2OXlQRkJ3YXdYVU91NkdCbm96UWQtRGQ4ZjVOQnNKVnZTWGI4RW5zcVpJNnRsYl9ZVlcxdldjWWg0MXJ5bDZqb3hlZjVodkhjSEZNeGlyZTBGRFg4RS12WjR4NEpxVDFGWWlEVWtlbUtVd1l3QTFvLWZJOEdxTmRZdmlENmZZWldBSDV0Y2RaYXQxa1pNalFvWWl4UzNsNXdZaEhiWjdWSnF5eG1IRXM?oc=5",
       "sourcePublishedAt": "2026-11-13T08:00:00Z",
-      "checkedAt": "2026-12-21T21:07:01.732674Z",
+      "checkedAt": "2026-12-22T02:42:16.072380Z",
       "sourceKey": "global:camera-feed-discovery",
       "exactFixtureVerified": false,
       "publicAccessConfirmed": false
@@ -134,7 +136,7 @@ window.TACTICAL_FEED_DATA = {
       "notes": "Worldwide discovery lead. Exact fixture, public territory and viewing route must be verified before confirmation. Any language or video-only feed is eligible.",
       "sourceUrl": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQTFhUM1c2Smt2OEx5amxNZG5UUXY4XzVGS3ZLRXpCU0NJQTJ1cGJpSUk5NUxzQmlpUE1YbURxeHFreWluS2NlalFIQmt3OXR3aWwxcnlwX2NYcFJ6NVhnRS1lQWE3c3NEbnlPOW5zUDdndkl2YW9JenVPR0NPMHBpMGdwS1FMMTdwc3VSZ3FyNDFzRVQ1OFRqSEU2UHl1U1gxR0VZVVJfY01NOEswVVRLXzVxU19jOUtkejlLZi1kUldpQ205N2N4S0VBb0xrUGJaQkcySDNKelpPc3h0UTN6YzJBd3Y2UENkdEhCVzFTZXJkZjBQTzBaS1paQzZ4R2NnOXFEd3BGMWhrZG8tQTlqam93?oc=5",
       "sourcePublishedAt": "2026-12-11T08:00:00Z",
-      "checkedAt": "2026-12-21T21:07:01.732674Z",
+      "checkedAt": "2026-12-22T02:42:16.072380Z",
       "sourceKey": "global:camera-feed-discovery",
       "exactFixtureVerified": false,
       "publicAccessConfirmed": false
@@ -155,7 +157,7 @@ window.TACTICAL_FEED_DATA = {
       "notes": "Worldwide discovery lead. Exact fixture, public territory and viewing route must be verified before confirmation. Any language or video-only feed is eligible.",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaER5N3M5ZmpLUl9zWk96b05rWG1qbExHandWclJfa2lORGtLV2JvQUpQRXl1dWYzVFhuRkdtVUl4b0RWSmcxU1dDR1JxWUlPUUp0ZDh1SFhKZ2xrVFdFbUtIeERmWlA4QmVfZi1aUDNOMm1lb0Z6MjkwdV9uVExoRC1IemU4ZnEzZDByTWJCVllGVndCTjVRR0Jab0dPZ29saVBMTmpBZS1KTllqSWxfc2JETGE4enZV0gG-AUFVX3lxTE44VURKZi1ncFUtN19mWGpNT2NMeEg5UDlZQjJNSlJoSWVEV3NBNXdESzVZQ1JpbFNyekNoMUdkZ2pLa2Y5TkpxYjVnb1lPeTFjYmhWVnFfbnhnVV8xa0xYXy1KVmozMmZjMGxzTnFnLTg3NVJTTlI3NzJnVDYxYTZKMlprcGxjTTR1aVZLSzFDWE03cXJnWThVcTVTVzh4WEdscy1XZVAyODVQamtUOWxmWE55SFl3SFBaUlFXTnc?oc=5",
       "sourcePublishedAt": "2026-12-07T08:00:00Z",
-      "checkedAt": "2026-12-21T21:07:01.732674Z",
+      "checkedAt": "2026-12-22T02:42:16.072380Z",
       "sourceKey": "global:camera-feed-discovery",
       "exactFixtureVerified": false,
       "publicAccessConfirmed": false
