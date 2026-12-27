@@ -1,49 +1,49 @@
 window.TACTICAL_FEED_DATA = {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-27T13:27:07.984696Z",
-  "lastAttemptAt": "2026-12-27T13:26:50.849647Z",
-  "lastSuccessfulScanAt": "2026-12-27T13:27:07.984696Z",
+  "updatedAt": "2026-12-27T19:50:40.525456Z",
+  "lastAttemptAt": "2026-12-27T19:50:22.568039Z",
+  "lastSuccessfulScanAt": "2026-12-27T19:50:40.525456Z",
   "scanStatus": "ok",
   "sourceHealth": [
     {
       "source": "news:UEFA Champions League",
       "ok": true,
-      "checkedAt": "2026-12-27T13:26:50.849942Z",
+      "checkedAt": "2026-12-27T19:50:22.568351Z",
       "count": 0
     },
     {
       "source": "news:Premier League",
       "ok": true,
-      "checkedAt": "2026-12-27T13:26:50.849942Z",
+      "checkedAt": "2026-12-27T19:50:22.568351Z",
       "count": 0
     },
     {
       "source": "news:MLS",
       "ok": true,
-      "checkedAt": "2026-12-27T13:26:50.849942Z",
+      "checkedAt": "2026-12-27T19:50:22.568351Z",
       "count": 0
     },
     {
       "source": "news:Bundesliga",
       "ok": true,
-      "checkedAt": "2026-12-27T13:26:50.849942Z",
+      "checkedAt": "2026-12-27T19:50:22.568351Z",
       "count": 0
     },
     {
       "source": "news:Serie A",
       "ok": true,
-      "checkedAt": "2026-12-27T13:26:50.849942Z",
+      "checkedAt": "2026-12-27T19:50:22.568351Z",
       "count": 0
     },
     {
       "source": "bundesliga:production",
       "ok": true,
-      "checkedAt": "2026-12-27T13:26:50.849942Z"
+      "checkedAt": "2026-12-27T19:50:22.568351Z"
     },
     {
       "source": "amazon:prime-vision",
       "ok": true,
-      "checkedAt": "2026-12-27T13:26:53.360501Z",
+      "checkedAt": "2026-12-27T19:50:24.946284Z",
       "count": 0,
       "pagesChecked": 2,
       "evidenceMode": "official-help-reviewed/client-rendered",
@@ -53,7 +53,7 @@ window.TACTICAL_FEED_DATA = {
     {
       "source": "sky:bundesliga-tactical",
       "ok": true,
-      "checkedAt": "2026-12-27T13:26:56.331614Z",
+      "checkedAt": "2026-12-27T19:50:28.262623Z",
       "count": 0,
       "exportsChecked": 11,
       "exportsExpected": 11,
@@ -62,36 +62,36 @@ window.TACTICAL_FEED_DATA = {
     {
       "source": "cbs:golazo-tactical",
       "ok": true,
-      "checkedAt": "2026-12-27T13:27:06.100566Z",
+      "checkedAt": "2026-12-27T19:50:38.978424Z",
       "count": 0,
       "duplicatesSuppressed": 0
     },
     {
       "source": "mls:alternate-cameras",
       "ok": true,
-      "checkedAt": "2026-12-27T13:27:06.100566Z",
+      "checkedAt": "2026-12-27T19:50:38.978424Z",
       "count": 0,
       "duplicatesSuppressed": 0
     },
     {
       "source": "premierleague:alternate-cameras",
       "ok": true,
-      "checkedAt": "2026-12-27T13:27:06.100566Z",
+      "checkedAt": "2026-12-27T19:50:38.978424Z",
       "count": 0,
       "duplicatesSuppressed": 0
     },
     {
       "source": "ligue1:expert-mode",
       "ok": true,
-      "checkedAt": "2026-12-27T13:27:06.100566Z",
+      "checkedAt": "2026-12-27T19:50:38.978424Z",
       "count": 0,
       "duplicatesSuppressed": 0
     },
     {
       "source": "global:camera-feed-discovery",
       "ok": true,
-      "checkedAt": "2026-12-27T13:27:06.930583Z",
-      "count": 7,
+      "checkedAt": "2026-12-27T19:50:39.684766Z",
+      "count": 9,
       "queriesChecked": 3,
       "queriesExpected": 3
     }
@@ -113,7 +113,7 @@ window.TACTICAL_FEED_DATA = {
       "notes": "Worldwide discovery lead. Exact fixture, public territory and viewing route must be verified before confirmation. Any language or video-only feed is eligible.",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSENIRzc2OXlQRkJ3YXdYVU91NkdCbm96UWQtRGQ4ZjVOQnNKVnZTWGI4RW5zcVpJNnRsYl9ZVlcxdldjWWg0MXJ5bDZqb3hlZjVodkhjSEZNeGlyZTBGRFg4RS12WjR4NEpxVDFGWWlEVWtlbUtVd1l3QTFvLWZJOEdxTmRZdmlENmZZWldBSDV0Y2RaYXQxa1pNalFvWWl4UzNsNXdZaEhiWjdWSnF5eG1IRXM?oc=5",
       "sourcePublishedAt": "2026-11-13T08:00:00Z",
-      "checkedAt": "2026-12-27T13:27:06.930583Z",
+      "checkedAt": "2026-12-27T19:50:39.684766Z",
       "sourceKey": "global:camera-feed-discovery",
       "exactFixtureVerified": false,
       "publicAccessConfirmed": false
@@ -134,7 +134,7 @@ window.TACTICAL_FEED_DATA = {
       "notes": "Worldwide discovery lead. Exact fixture, public territory and viewing route must be verified before confirmation. Any language or video-only feed is eligible.",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVkx1UTFvR2RQbGxRZFA3NVJZQlNnNkh5SEVOV1dyYzYtTUZhbDVzSklhdzBvTDFucy1ySlZoWmRLcDdpNzBkVnhMMWRqSXJsLXJrel9NakltVWRWTnZibWk3cTBnbGZwWFRoT3Y3QTlDYTd0Z3FNVHd3MHpjYkxXMWE4dWZIbEpVX0M4TWtGRmtjcDVsM0dwSXNkdHVERTV0ZTVLbGRHdU1ObHhiVXk2ajdEYjRQVXZiR3NoMUxla2FDWG51UDh4RzZPeWZXV2xjd0pkaTFQWXFZclNUWjBRLVA4bzRqRUN5WjdHNFFWVQ?oc=5",
       "sourcePublishedAt": "2026-12-12T07:57:40Z",
-      "checkedAt": "2026-12-27T13:27:06.930583Z",
+      "checkedAt": "2026-12-27T19:50:39.684766Z",
       "sourceKey": "global:camera-feed-discovery",
       "exactFixtureVerified": false,
       "publicAccessConfirmed": false
@@ -155,7 +155,7 @@ window.TACTICAL_FEED_DATA = {
       "notes": "Worldwide discovery lead. Exact fixture, public territory and viewing route must be verified before confirmation. Any language or video-only feed is eligible.",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaER5N3M5ZmpLUl9zWk96b05rWG1qbExHandWclJfa2lORGtLV2JvQUpQRXl1dWYzVFhuRkdtVUl4b0RWSmcxU1dDR1JxWUlPUUp0ZDh1SFhKZ2xrVFdFbUtIeERmWlA4QmVfZi1aUDNOMm1lb0Z6MjkwdV9uVExoRC1IemU4ZnEzZDByTWJCVllGVndCTjVRR0Jab0dPZ29saVBMTmpBZS1KTllqSWxfc2JETGE4enZV0gG-AUFVX3lxTE44VURKZi1ncFUtN19mWGpNT2NMeEg5UDlZQjJNSlJoSWVEV3NBNXdESzVZQ1JpbFNyekNoMUdkZ2pLa2Y5TkpxYjVnb1lPeTFjYmhWVnFfbnhnVV8xa0xYXy1KVmozMmZjMGxzTnFnLTg3NVJTTlI3NzJnVDYxYTZKMlprcGxjTTR1aVZLSzFDWE03cXJnWThVcTVTVzh4WEdscy1XZVAyODVQamtUOWxmWE55SFl3SFBaUlFXTnc?oc=5",
       "sourcePublishedAt": "2026-12-07T08:00:00Z",
-      "checkedAt": "2026-12-27T13:27:06.930583Z",
+      "checkedAt": "2026-12-27T19:50:39.684766Z",
       "sourceKey": "global:camera-feed-discovery",
       "exactFixtureVerified": false,
       "publicAccessConfirmed": false
@@ -176,14 +176,14 @@ window.TACTICAL_FEED_DATA = {
       "notes": "Worldwide discovery lead. Exact fixture, public territory and viewing route must be verified before confirmation. Any language or video-only feed is eligible.",
       "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWHpfYUlmdlBlNW5zd3ZjQTFRSWRLU0lDWTk0U1lKTW1DUXlBMGZmZDFKaXQ1YllHSFFBWEtpMnIwVmFqSWZyQkJwN3VQbWFZNWdpLWNBNkZSRmJ1alN4SGNldjRoZHh1TmVyS29vVzFrOUNaSk1meUZVaUlhTGR0a2NURV9zcTY1RENLSnhrU0VyY3ZtS0hwUFBEa0JIenVoSVpmU2VRSE82RUhnUnFxa0Rhbmt5TTdoTUo5QnJER3lEVnFHM0E?oc=5",
       "sourcePublishedAt": "2026-12-04T08:00:00Z",
-      "checkedAt": "2026-12-27T13:27:06.930583Z",
+      "checkedAt": "2026-12-27T19:50:39.684766Z",
       "sourceKey": "global:camera-feed-discovery",
       "exactFixtureVerified": false,
       "publicAccessConfirmed": false
     },
     {
-      "id": "global-lead-329c2d5984fde0c0",
-      "match": "REF CAM: Watch Hull v Brighton through official's eyes - Premier League",
+      "id": "global-lead-bdba73c143dd27d0",
+      "match": "Ref Cam: Newcastle v Sunderland through official's eyes - Premier League",
       "competition": "Other / global",
       "kickoff": null,
       "type": "ref",
@@ -195,9 +195,51 @@ window.TACTICAL_FEED_DATA = {
       "access": "unknown",
       "territories": [],
       "notes": "Worldwide discovery lead. Exact fixture, public territory and viewing route must be verified before confirmation. Any language or video-only feed is eligible.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVkdkdU4xcmRmR3B4bjVCaXowYUh5azBHZTJRbmVYTm04UmRvSWRHZW9hM3BkLTZFYXlUU2xibWJsaEd2N1BPX2NLaHN4ekQyZEw5X3h3X2hERV9ZQS1xV3Q0MHFMYmxKWGluZmR3UFp5X3NNT2VjS0RIaWdCRUhGTnk0bVljQWhCYzZPSlhKUmxuSXVtOHV4QmpURDB2YjFLMXktN2VIaw?oc=5",
-      "sourcePublishedAt": "2026-11-26T14:24:43Z",
-      "checkedAt": "2026-12-27T13:27:06.930583Z",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNldmMk1wcThvZzZpWnlvU3gzZlFjVFZicXpDVFl1REotNWdJc2g4NGlEYkJOREdwSGh4UEdWMkJJWVhOdkQwWG9uMGcwVWtqZ2lqanFVd0lWcy04VDhmU204eGRmUVpqRTUwMC0wMks2YnRMRTczZXFCMk5WazJqTE9CSVdjWEtFOEdkS25RemZCZnlBeXE3NFV0MjNPSDBVbFE?oc=5",
+      "sourcePublishedAt": "2026-12-09T13:04:03Z",
+      "checkedAt": "2026-12-27T19:50:39.684766Z",
+      "sourceKey": "global:camera-feed-discovery",
+      "exactFixtureVerified": false,
+      "publicAccessConfirmed": false
+    },
+    {
+      "id": "global-lead-d34029a60b41d4a5",
+      "match": "Sky Sports to use Ref Cam for first time in Scottish football at Ibrox derby - Glasgow Times",
+      "competition": "Other / global",
+      "kickoff": null,
+      "type": "ref",
+      "status": "candidate",
+      "platform": "Global discovery — carrier unverified",
+      "language": "Unknown",
+      "commentary": "Audio/commentary not yet verified",
+      "usAvailability": null,
+      "access": "unknown",
+      "territories": [],
+      "notes": "Worldwide discovery lead. Exact fixture, public territory and viewing route must be verified before confirmation. Any language or video-only feed is eligible.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa3BTeFpoQXUzNmNIbHdTM2ZCSHp6XzdBZ3BEekgxMTJJSEU5T0VQaXE1U00xaDhhNXBNLVRBYndrVGlNSTZzRER4TEl4SmdxS2Y5WFk3T3pyNWdON3JEV19FcFVaSHNQTmZ2MVJjSGpzM2QyRE1oVEo2U3NaVkJvTFZLOUNLQUtNR1JscVJWZXY4cFAyOU1MYnRYYmRQRWVqakE?oc=5",
+      "sourcePublishedAt": "2026-12-27T15:57:59Z",
+      "checkedAt": "2026-12-27T19:50:39.684766Z",
+      "sourceKey": "global:camera-feed-discovery",
+      "exactFixtureVerified": false,
+      "publicAccessConfirmed": false
+    },
+    {
+      "id": "global-lead-a819e7aff0978127",
+      "match": "Rangers vs Celtic to feature Ref Cam for first time as Sky Sports make Scottish football history - The Scottish Sun",
+      "competition": "Other / global",
+      "kickoff": null,
+      "type": "ref",
+      "status": "candidate",
+      "platform": "Global discovery — carrier unverified",
+      "language": "Unknown",
+      "commentary": "Audio/commentary not yet verified",
+      "usAvailability": null,
+      "access": "unknown",
+      "territories": [],
+      "notes": "Worldwide discovery lead. Exact fixture, public territory and viewing route must be verified before confirmation. Any language or video-only feed is eligible.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQzhuZGQya0dRWVdRVWdKcDZpRk9hT21vOG0zQXpRSDRCTlptc3hxRkJPOHVjZUM0RXhxeWhIdjd5Xzg5NkRSMThhWlhadzEwYTdrUEtycUJTaU5jSkJXYnhTNmw5TUhXY2pPRW5CQnNyVlZmT0FQdURqYUFjUWhyVkpMVnFNbXNPX2c?oc=5",
+      "sourcePublishedAt": "2026-12-27T14:09:00Z",
+      "checkedAt": "2026-12-27T19:50:39.684766Z",
       "sourceKey": "global:camera-feed-discovery",
       "exactFixtureVerified": false,
       "publicAccessConfirmed": false
@@ -218,7 +260,7 @@ window.TACTICAL_FEED_DATA = {
       "notes": "Worldwide discovery lead. Exact fixture, public territory and viewing route must be verified before confirmation. Any language or video-only feed is eligible.",
       "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeHVvelhTRklNb09lMlA3VzNsLVRtR1pWbGVKa2tOQUlVbk1ZQ1Y2MWhZczdpaVk4Q2hpdndvaW5PNl92SDkyYXFtOW1WLTNuQkZaSEplWmR2SWprSkJHcmgteWVXSzFzMllfRlVQa1V2dGxBUlRtTlhxeGY2MXJYVl9DUV9LVk1EbGwzR0x3SVhYYjFKTDBMdlpCMHJqcUoxNHpEWFVXd05WN0xSeGfSAbMBQVVfeXFMTXFia3dFMFZhN015Unc4dmFQenRtRTNSTDdKZ1k0aHRVQ3phRkhLWHltYmJPVEFFTWxzY1RGRVVKdG1MemY0bGNrZE9sbzkzQmRxN2syU0pFTEJzVzVXTUxma0tfN3FLZlppSDhIMlB1a1Fta2FpdGNhclpodFdYZGEyeGRUUndyS0hTRmlSTVFwUHZ1X1d5dVYyQkRtSkJrWGstYmZ6SlVfdzczbEthTHJKWE0?oc=5",
       "sourcePublishedAt": "2026-12-10T08:00:00Z",
-      "checkedAt": "2026-12-27T13:27:06.930583Z",
+      "checkedAt": "2026-12-27T19:50:39.684766Z",
       "sourceKey": "global:camera-feed-discovery",
       "exactFixtureVerified": false,
       "publicAccessConfirmed": false
@@ -239,7 +281,7 @@ window.TACTICAL_FEED_DATA = {
       "notes": "Worldwide discovery lead. Exact fixture, public territory and viewing route must be verified before confirmation. Any language or video-only feed is eligible.",
       "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWlFBVnVCc3gzckJ4QkVqeHRsOWNjdXRRS0ctZy0wRVJSdTZlZng5MDU1ekVFcThBS3dmVkdYRTdNVzNPUVlIVWdNUTZlTi11T2hNV1BuTnNqRUVfc2x5RDlsVTU5LUhMc3lPMTRSUDNnSFlTdmdrRGIyZnh3N2ExQjhkWE5UTTlvaVNHY3JDc3JOdUZ1QUJIMlpDV3p0b1NjSUMwWUhNb9IBrAFBVV95cUxQYm9jMk0tYzFrZndHTEVtOHNhZ3hGTnlZUDlGTU0xSDdOV25EdUZIenFiaFliQXNNRGkyOFU2SUFHZHZtVWpoRFhSOTdGRGlWVEMyQWw0cnpudDFNOHF3QWNoOHJOQ3ljdUpDb2lFQnNzRXpOUGI4bXFfeFE4dUhFZHhQSmtTSXQ5UkhqaFluWXRhajNHaGhMeDJZd2ZkelRfaGdzN3lPUkVfb3Z6?oc=5",
       "sourcePublishedAt": "2026-12-10T08:00:00Z",
-      "checkedAt": "2026-12-27T13:27:06.930583Z",
+      "checkedAt": "2026-12-27T19:50:39.684766Z",
       "sourceKey": "global:camera-feed-discovery",
       "exactFixtureVerified": false,
       "publicAccessConfirmed": false
